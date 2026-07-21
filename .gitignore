@@ -1,0 +1,21 @@
+# Секреты — НИКОГДА не коммитим в репозиторий
+.env
+
+# База данных с записями клиентов
+data/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / редакторы
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
